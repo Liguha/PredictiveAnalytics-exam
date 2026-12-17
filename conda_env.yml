@@ -1,0 +1,33 @@
+name: predictive_analytics
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  # OpenBLAS backend: the MKL numpy build crashes on Windows (numpy.linalg.inv)
+  - libblas=*=*openblas
+  - liblapack=*=*openblas
+  - libcblas=*=*openblas
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - lightgbm
+  - shap
+  - numba
+  - matplotlib
+  - seaborn
+  - jupyter
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - ipywidgets
+  - tqdm
+  - requests
+  - pyyaml
+  - pip
+  - pip:
+      - pyarrow
+      - scikit-base
+      - sktime
